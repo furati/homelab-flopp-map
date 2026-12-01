@@ -2,4 +2,4 @@
 # Dockerfile und CI lesen diese Datei (sh-kompatibel, wird per `.` eingelesen).
 # renovate: datasource=git-refs depName=https://github.com/flopp/map
 UPSTREAM_REF=master
-UPSTREAM_COMMIT=0c868739690f8f3871464846cec89a07817df0d2
+UPSTREAM_COMMIT=a4df5dbf1aac351c6fa4f5b14481783183cbd83c
